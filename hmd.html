@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>for you ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#ffd6e7,#ffffff);
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+max-width:750px;
+margin:auto;
+padding:40px 20px;
+}
+
+.photo{
+width:100%;
+max-width:520px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+margin-bottom:25px;
+}
+
+h1{
+color:#ff3b7f;
+font-size:42px;
+margin-bottom:30px;
+}
+
+.section{
+background:white;
+padding:30px;
+border-radius:20px;
+margin:40px 0;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+opacity:0;
+transform:translateY(40px);
+transition:all 1s ease;
+}
+
+.section.show{
+opacity:1;
+transform:translateY(0);
+}
+
+p{
+font-size:19px;
+line-height:1.8;
+}
+
+.final{
+font-size:22px;
+color:#ff3b7f;
+font-weight:bold;
+}
+
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:float 8s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-110vh);opacity:0;}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="bibibi.jpg" class="photo">
+
+<h1>happy national men's day ❤️</h1>
+
+<div class="section">
+<p>
+today is a small excuse to remind you how much the kind of person you are matters. sometimes people go through their days without hearing that they are appreciated, without being reminded that their presence has a real impact on the people around them. i never want you to feel like you are just another person moving through the world unnoticed, because the truth is that you bring something unique into every space you enter. the way you think, the way you react to things, the way you talk and the way you simply exist around others creates a kind of atmosphere that people remember, even if they don’t always say it out loud.
+
+there is a quiet strength in you that deserves recognition. not the kind of strength that people show off or try to prove, but the kind that appears in everyday moments — in patience, in understanding, in staying calm when things are complicated, and in continuing to move forward even when life feels heavy. that kind of strength is rare, and it deserves appreciation more than most people realize.
+
+today is just one day on the calendar, but it’s a good reminder that you deserve respect, appreciation and kindness not only today but every single day. you deserve to feel valued for who you are and for the effort you put into the world around you. and even if you sometimes doubt yourself, there are people who see the good in you very clearly.</p>
+</div>
+
+<div class="section">
+<p>
+i hope you always remember that being a good man is not about never making mistakes or always having everything perfectly figured out. it is about the way you treat people when no one is watching, the way you care about the feelings of others, and the way you try to grow and become better over time. those things say much more about a person than any achievements or titles ever could.
+
+life has a way of putting pressure on people to always be strong, always be confident, always be certain about everything. but real strength is much more human than that. it is about continuing even when things are confusing, about learning from experiences, and about keeping your kindness even in situations where it would be easier to lose it.
+
+from what i see, you carry a lot of those qualities with you. you show patience when things take time, you show understanding when someone needs it, and you show honesty in the way you speak and the way you interact with people. those are the kinds of traits that make someone truly admirable, even if they don’t always get recognized.
+</p>
+</div>
+
+<div class="section">
+<p>
+i also hope that life gives you many moments where you can slow down and actually see how far you have come. people often focus so much on what they still need to achieve that they forget to look back and notice the progress they have already made. every experience, every challenge and every step forward shapes who you are becoming.
+
+you deserve moments of peace, moments of happiness and moments where you can feel proud of yourself. the world can be demanding and sometimes exhausting, but even in the middle of all of that, there should always be space for joy, laughter and simple days that remind you that life is more than just responsibilities.
+
+i hope the future brings you opportunities that excite you, people who treat you with the respect you deserve, and experiences that make you feel alive and inspired. you deserve a life where good things happen not only occasionally but often enough to remind you that all the effort you put into life truly matters.
+</p>
+</div>
+
+<div class="section">
+<p>
+and finally, i just want to say thank you for being part of my life. the conversations we share, the moments we spend talking or laughing, and even the simple everyday interactions mean more than they might seem at first. sometimes the most meaningful parts of life are not the big dramatic events but the small moments that quietly become memories.
+
+i appreciate the way you listen, the way you think about things, and the way you bring your own perspective into conversations. those moments create a kind of connection that makes ordinary days feel a little more interesting and a little more meaningful.
+
+so today i hope you take a moment to remember that you are appreciated, that you are valued, and that your presence in this world genuinely matters. there are people who are glad that you exist exactly as you are, and today is simply a reminder of that.
+</p>
+</div>
+
+<div class="section">
+<p class="final">
+and one last thing...
+
+no matter where life takes you, i hope you never forget that you are appreciated more than you realize and that your presence makes a difference in ways you might not always see. today is simply a small reminder of that. ❤️
+</p>
+</div>
+
+</div>
+
+<script>
+
+const sections = document.querySelectorAll(".section");
+
+function reveal(){
+sections.forEach(section=>{
+const top = section.getBoundingClientRect().top;
+if(top < window.innerHeight - 100){
+section.classList.add("show");
+}
+});
+}
+
+window.addEventListener("scroll", reveal);
+reveal();
+
+setInterval(function(){
+
+let heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+heart.style.animationDuration=(Math.random()*5+5)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{heart.remove()},8000);
+
+},500);
+
+</script>
+
+</body>
+</html>
